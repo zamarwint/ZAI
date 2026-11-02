@@ -7,12 +7,15 @@ This is ZW's telegram bot agent. It is an AI assistant that sends messages on hi
 - Node.js
 - Express
 - Google Gemini API
+- Node Telegram Bot API
 - TypeScript
 
-## Dependencies required
+## Commands
 
-1. @google/generative-ai dotenv express node-telegram-bot-api
-2. @types/express @types/node nodemon tsx typescript --save-dev
+1. ```/start``` - Start the bot.
+2. ```/help``` - Shows the help message.
+
+Aside from these commands, you can just speak to the bot like you would text your friend.
 
 ## Credits
 

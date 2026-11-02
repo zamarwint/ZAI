@@ -120,5 +120,29 @@ export const botData: BotData = {
       keywords: ["bye", "goodbye", "see ya", "cya"],
       response: "Goodbye! Thanks for visiting the portfolio. Have a great day!",
     },
+    {
+      keywords: [
+        "wardpass",
+        "credential management system",
+        "How did you build WardPass",
+        "How did you build WardPass?",
+        "What is WardPass?",
+      ],
+      response:
+        "WardPass is a comprehensive credential management system designed to securely store, manage, and share credentials. It features end-to-end encryption, multi-factor authentication, and seamless integration with various platforms. It was bult using Next.js, Shadcn, Tailwind, TypeScript, PostgreSQL hosted on Neon, and with packages such as @noble/ciphers and @noble/hashes.",
+    },
+    {
+      keywords: ["What kind of roles are you looking for?"],
+      response:
+        "I am looking for roles as a full-stack developer, ideally where I can work on challenging projects and continuously learn and grow.",
+    },
+    {
+      keywords: [
+        "How did you get into cybersecurity?",
+        "Why did you choose cybersecurity?",
+      ],
+      response:
+        "I first became interested in cybersecurity when I was working on my WardPass project. I realized the importance of data security and decided to pursue a career in cybersecurity.",
+    },
   ],
 };
