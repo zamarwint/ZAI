@@ -1,5 +1,5 @@
 {
-  "name": "tele-agent",
+  "name": "zai",
   "version": "0.0.2",
   "description": "A telegram bot that acts on Zamar's behalf.",
   "main": "dist/server.js",

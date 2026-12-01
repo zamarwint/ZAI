@@ -1,6 +1,6 @@
-# Tele-Agent Main Plan
+# ZAI Main Plan
 
-What is ZW's Tele-Agent? It is a telegram bot that acts on Zamar's behalf. You ask the bot questions concerning Zamar and it will answer you as long as the question pertains to his skills, projects, experience, or how to contact him.
+What is ZAI? It is a telegram bot that acts on Zamar's behalf. You ask the bot questions concerning Zamar and it will answer you as long as the question pertains to his skills, projects, experience, or how to contact him.
 
 ## Tech stack Plan
 
